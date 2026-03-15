@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'Quotes/css/style.css' %}">
+    <title>Quotes App</title>
+</head>
+<body>
+<h1>Quotes Application</h1> 
+
+<a href="{% url 'quote_list' %}">Home</a> |
+<a href="{% url 'add_quote' %}">Add Quote</a> 
+<hr>
+
+{% block content %}
+
+{% endblock  %}  
+</body>
+</html>

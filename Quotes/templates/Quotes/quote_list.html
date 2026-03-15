@@ -1,0 +1,24 @@
+{% extends "Quotes/base.html" %}
+
+{% block  content %}
+
+<h2>All Quotes</h2>
+
+<a href="{% url 'add_quote' %}">Add New Quote</a>
+
+<ul>
+
+{% for quote in quotes %}
+
+  <li>
+     "{{ quote.quote_txt }}" - {{ quote.author }}
+
+     <a href="{% url 'edit_quote' quote.id %}">Edit</a>
+     <a href="{% url 'delete_quote' quote.id %}">Delete</a>
+ 
+  </li>
+
+{% endfor %}
+</ul>
+
+{% endblock  %}
